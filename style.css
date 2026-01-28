@@ -1,0 +1,86 @@
+
+
+@font-face {
+    font-family:"BigShoulders";
+    src:url('fonts/BigShoulders-VariableFont_opsz,wght.ttf');
+
+}
+@font-face {
+    font-family:"LexendDeca";
+    src:url('fonts/LexendDeca-VariableFont_wght.ttf');
+
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: hsl(0, 0%, 95%);
+}
+.container{
+    display:flex;
+    max-width:900px;
+    border-radius: 12px;
+    overflow:hidden;
+}
+.container p
+{
+    font-family:"LexendDeca";
+    line-height:1.7;
+    font-size: 15px;
+    margin-bottom:40px;
+    color:hsla(0, 0%, 100%, 0.75);
+}
+
+.container h2
+{
+font-family:"BigShoulders";
+font-weight:700;
+font-size: 30px;
+color:hsl(0, 0%, 95%);
+letter-spacing: 2px;
+margin:30px 0 20px;
+}
+.box1
+{
+background:hsl(31, 77%, 52%);
+padding:40px;
+flex:1;
+
+}
+.box2
+{
+background: hsl(184, 100%, 22%);
+padding:40px;
+flex:1;
+}
+
+.box3
+{
+background:hsl(179, 100%, 13%);
+padding:40px;
+flex:1;
+}
+
+button {
+  background: hsl(0, 0%, 95%);
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-family: "LexendDeca";
+  cursor: pointer;
+}
+
+.btn1
+{
+     color:hsl(31, 77%, 52%);
+}
+.btn2
+{
+
+    color:hsl(184, 100%, 22%);
+}
+.btn3
+{
+    color:hsl(179, 100%, 13%);
+}
